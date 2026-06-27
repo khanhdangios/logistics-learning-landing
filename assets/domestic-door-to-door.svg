@@ -1,0 +1,44 @@
+<svg width="960" height="560" viewBox="0 0 960 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="560" rx="32" fill="#FFF9F0"/>
+  <rect x="34" y="34" width="892" height="492" rx="28" fill="#F8F2E8" stroke="#D5D0C6"/>
+
+  <text x="72" y="92" fill="#0A4F4B" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="28" font-weight="700">Ví dụ: Giao nội địa kho Bình Dương → kho Hà Nội</text>
+  <text x="72" y="124" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">Case door-to-door trong nước thường gặp khi khách cần chuyển hàng giữa hai kho mà không qua bước xuất nhập khẩu.</text>
+
+  <rect x="72" y="170" width="214" height="140" rx="24" fill="#ECF8F4" stroke="#9DCFC5" stroke-width="2"/>
+  <rect x="116" y="208" width="126" height="64" rx="14" fill="#C86F33"/>
+  <rect x="132" y="228" width="26" height="20" rx="4" fill="#FFF8F0"/>
+  <rect x="166" y="228" width="26" height="20" rx="4" fill="#FFF8F0"/>
+  <text x="106" y="342" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="26" font-weight="700">1. Kho Bình Dương</text>
+  <text x="96" y="372" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">Lấy hàng, kiểm số lượng,</text>
+  <text x="100" y="396" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">chốt thời gian pickup</text>
+
+  <path d="M286 240H394" stroke="#0F766E" stroke-width="14" stroke-linecap="round"/>
+  <path d="M366 210L400 240L366 270" stroke="#0F766E" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g transform="translate(380 154)">
+    <rect x="20" y="70" width="194" height="76" rx="16" fill="#208E84"/>
+    <rect x="118" y="32" width="78" height="54" rx="12" fill="#208E84"/>
+    <circle cx="76" cy="154" r="24" fill="#155F5A"/>
+    <circle cx="174" cy="154" r="24" fill="#155F5A"/>
+    <rect x="38" y="92" width="48" height="26" rx="6" fill="#DDF5EF"/>
+    <text x="36" y="194" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="26" font-weight="700">2. Xe tải / linehaul</text>
+    <text x="20" y="224" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">Đi đường bộ Bắc - Nam hoặc</text>
+    <text x="28" y="248" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">qua điểm trung chuyển nội địa</text>
+  </g>
+
+  <path d="M614 240H724" stroke="#0F766E" stroke-width="14" stroke-linecap="round"/>
+  <path d="M696 210L730 240L696 270" stroke="#0F766E" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="730" y="170" width="156" height="140" rx="24" fill="#ECF8F4" stroke="#9DCFC5" stroke-width="2"/>
+  <rect x="766" y="204" width="84" height="60" rx="14" fill="#1C8C82"/>
+  <rect x="780" y="224" width="18" height="16" rx="3" fill="#EFFFFB"/>
+  <rect x="804" y="224" width="18" height="16" rx="3" fill="#EFFFFB"/>
+  <text x="758" y="342" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="26" font-weight="700">3. Kho Hà Nội</text>
+  <text x="754" y="372" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">Nhận hàng, kiểm đếm,</text>
+  <text x="746" y="396" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">ký nhận và bàn giao cuối</text>
+
+  <rect x="72" y="428" width="814" height="70" rx="20" fill="#FFFDF8" stroke="#E3D9C9"/>
+  <text x="96" y="456" fill="#0A4F4B" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="700">Điểm cần nhớ</text>
+  <text x="96" y="480" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="17">• Với case nội địa kho đến kho, hãy hỏi rõ thời gian lấy hàng, loại xe, tải trọng, yêu cầu bốc xếp và bằng chứng giao hàng (POD / biên bản ký nhận).</text>
+</svg>

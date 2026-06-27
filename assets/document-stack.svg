@@ -1,0 +1,23 @@
+<svg width="960" height="560" viewBox="0 0 960 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="560" rx="32" fill="#FFF9F0"/>
+  <rect x="48" y="48" width="864" height="464" rx="28" fill="#FFFDF8" stroke="#DDD5C8"/>
+  <text x="82" y="96" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="34" font-weight="700">Bộ chứng từ cơ bản trong một lô hàng</text>
+  <text x="82" y="128" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20">Đọc theo thứ tự gần với cách chúng xuất hiện trong thực tế.</text>
+  <path d="M150 188V430" stroke="#0F766E" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="150" cy="214" r="18" fill="#0F766E"/>
+  <circle cx="150" cy="290" r="18" fill="#0F766E"/>
+  <circle cx="150" cy="366" r="18" fill="#0F766E"/>
+  <circle cx="150" cy="442" r="18" fill="#0F766E"/>
+  <rect x="202" y="180" width="652" height="68" rx="18" fill="#F3ECE1" stroke="#DDD5C8"/>
+  <rect x="202" y="256" width="652" height="68" rx="18" fill="#EDF7F4" stroke="#B8DCCF"/>
+  <rect x="202" y="332" width="652" height="68" rx="18" fill="#F3ECE1" stroke="#DDD5C8"/>
+  <rect x="202" y="408" width="652" height="68" rx="18" fill="#EDF7F4" stroke="#B8DCCF"/>
+  <text x="232" y="212" fill="#0A4F4B" font-family="Arial, sans-serif" font-size="22" font-weight="700">1. Invoice + Packing List</text>
+  <text x="232" y="235" fill="#5C675D" font-family="Arial, sans-serif" font-size="18">Thông tin thương mại và chi tiết đóng gói của lô hàng.</text>
+  <text x="232" y="288" fill="#0A4F4B" font-family="Arial, sans-serif" font-size="22" font-weight="700">2. Booking + SI</text>
+  <text x="232" y="311" fill="#5C675D" font-family="Arial, sans-serif" font-size="18">Dùng để đặt chỗ và gửi dữ liệu phát hành vận đơn.</text>
+  <text x="232" y="364" fill="#0A4F4B" font-family="Arial, sans-serif" font-size="22" font-weight="700">3. B/L hoặc AWB</text>
+  <text x="232" y="387" fill="#5C675D" font-family="Arial, sans-serif" font-size="18">Chứng từ gắn với vận chuyển chính bằng biển hoặc hàng không.</text>
+  <text x="232" y="440" fill="#0A4F4B" font-family="Arial, sans-serif" font-size="22" font-weight="700">4. Arrival Notice + D/O</text>
+  <text x="232" y="463" fill="#5C675D" font-family="Arial, sans-serif" font-size="18">Thông báo hàng đến và lệnh giao hàng phục vụ giai đoạn nhận hàng.</text>
+</svg>

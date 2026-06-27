@@ -1,0 +1,38 @@
+<svg width="960" height="560" viewBox="0 0 960 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="560" rx="32" fill="#FFF9F0"/>
+  <text x="70" y="88" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="34" font-weight="700">FOB vs DDP: bên nào lo đến đâu?</text>
+  <rect x="70" y="126" width="380" height="350" rx="28" fill="#F8F2E8" stroke="#D5D0C6"/>
+  <rect x="510" y="126" width="380" height="350" rx="28" fill="#EDF7F4" stroke="#A6D2C9"/>
+
+  <text x="104" y="176" fill="#C46A2E" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="30" font-weight="700">FOB</text>
+  <text x="544" y="176" fill="#0F766E" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="30" font-weight="700">DDP</text>
+
+  <path d="M104 228H416" stroke="#16211C" stroke-width="8" stroke-linecap="round" stroke-dasharray="14 14"/>
+  <path d="M544 228H856" stroke="#16211C" stroke-width="8" stroke-linecap="round" stroke-dasharray="14 14"/>
+
+  <rect x="102" y="256" width="132" height="44" rx="12" fill="#D9EFE8"/>
+  <rect x="250" y="256" width="132" height="44" rx="12" fill="#D9EFE8"/>
+  <rect x="102" y="316" width="132" height="44" rx="12" fill="#D9EFE8"/>
+  <rect x="250" y="316" width="132" height="44" rx="12" fill="#FFE2CD"/>
+
+  <text x="126" y="285" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="700">Kho xuất</text>
+  <text x="268" y="285" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="700">Cảng đi</text>
+  <text x="120" y="345" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="700">Lên tàu</text>
+  <text x="258" y="345" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="700">Các phần sau</text>
+  <text x="104" y="392" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20">Người bán lo đến khi hàng</text>
+  <text x="104" y="418" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20">đã lên tàu tại cảng xuất.</text>
+  <text x="104" y="444" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20">Các phần sau thường người mua lo.</text>
+
+  <rect x="542" y="256" width="132" height="44" rx="12" fill="#D9EFE8"/>
+  <rect x="690" y="256" width="132" height="44" rx="12" fill="#D9EFE8"/>
+  <rect x="542" y="316" width="132" height="44" rx="12" fill="#D9EFE8"/>
+  <rect x="690" y="316" width="132" height="44" rx="12" fill="#D9EFE8"/>
+
+  <text x="566" y="285" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="700">Kho xuất</text>
+  <text x="708" y="285" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="700">Cảng đi</text>
+  <text x="560" y="345" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="700">Tàu đến</text>
+  <text x="706" y="345" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="700">Tận nơi nhận</text>
+  <text x="544" y="392" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20">Người bán thường lo gần như</text>
+  <text x="544" y="418" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20">trọn gói đến nơi nhận cuối cùng.</text>
+  <text x="544" y="444" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20">Cần kiểm soát chi phí rất kỹ.</text>
+</svg>

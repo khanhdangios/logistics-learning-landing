@@ -1,0 +1,36 @@
+<svg width="960" height="560" viewBox="0 0 960 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="560" rx="32" fill="#FFF9F0"/>
+  <rect x="48" y="48" width="864" height="464" rx="28" fill="#FFFDF8" stroke="#DDD5C8"/>
+  <text x="84" y="96" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="34" font-weight="700">Timeline của cut-off, ETD và ETA</text>
+  <text x="84" y="128" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20">Hiểu theo mốc thời gian để tránh nhầm lẫn khi làm việc với khách.</text>
+
+  <path d="M140 292H820" stroke="#16211C" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="230" cy="292" r="18" fill="#C46A2E"/>
+  <circle cx="430" cy="292" r="18" fill="#0F766E"/>
+  <circle cx="670" cy="292" r="18" fill="#0F766E"/>
+  <circle cx="790" cy="292" r="18" fill="#C46A2E"/>
+
+  <rect x="174" y="176" width="120" height="62" rx="18" fill="#F6DEC8"/>
+  <rect x="370" y="146" width="120" height="62" rx="18" fill="#D9EFE8"/>
+  <rect x="610" y="146" width="120" height="62" rx="18" fill="#D9EFE8"/>
+  <rect x="706" y="378" width="146" height="62" rx="18" fill="#F1E7D8"/>
+
+  <text x="191" y="214" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="22" font-weight="700">Cut-off</text>
+  <text x="411" y="184" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="22" font-weight="700">ETD</text>
+  <text x="651" y="184" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="22" font-weight="700">ETA</text>
+  <text x="729" y="416" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="700">Nhận hàng</text>
+
+  <text x="156" y="346" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">Hạn nộp SI, VGM</text>
+  <text x="178" y="370" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">và hàng vào bãi</text>
+
+  <text x="360" y="346" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">Tàu dự kiến</text>
+  <text x="382" y="370" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">khởi hành</text>
+
+  <text x="622" y="346" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">Tàu dự kiến</text>
+  <text x="650" y="370" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">đến</text>
+
+  <text x="690" y="476" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">Thông quan, D/O, giao cuối</text>
+
+  <text x="84" y="482" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="19">Cut-off đến trước ETD. ETD và ETA là thời gian dự kiến,</text>
+  <text x="84" y="506" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="19">vì vậy cần nói rõ với khách để tránh kỳ vọng sai.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg width="960" height="760" viewBox="0 0 960 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="760" rx="32" fill="#FFF9F0"/>
+  <rect x="44" y="44" width="872" height="672" rx="28" fill="#F8F2E8" stroke="#D5D0C6"/>
+
+  <text x="74" y="102" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="34" font-weight="700">Sales bàn giao gì cho Ops sau khi khách chốt?</text>
+  <text x="74" y="138" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20">Bố cục dọc giúp nhìn rõ phần việc và tránh chồng chữ khi nội dung tiếng Việt dài.</text>
+
+  <rect x="102" y="182" width="756" height="138" rx="28" fill="#EDF7F4" stroke="#A6D2C9"/>
+  <text x="136" y="228" fill="#0F766E" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="30" font-weight="700">1. Sales chốt với khách</text>
+  <text x="136" y="270" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="21">• Nhận yêu cầu và làm rõ nhu cầu</text>
+  <text x="136" y="304" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="21">• Báo giá, chốt phạm vi dịch vụ và timeline</text>
+
+  <path d="M480 328V372" stroke="#0F766E" stroke-width="12" stroke-linecap="round"/>
+  <path d="M458 356L480 380L502 356" stroke="#0F766E" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="152" y="394" width="656" height="160" rx="28" fill="#FFF8EE" stroke="#D5D0C6"/>
+  <text x="186" y="442" fill="#C46A2E" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="30" font-weight="700">2. Handoff nội bộ</text>
+  <text x="186" y="484" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20">• Tuyến đi, cảng đi, cảng đến</text>
+  <text x="186" y="516" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20">• Loại hàng, số lượng, CBM hoặc loại container</text>
+  <text x="186" y="548" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20">• Incoterm, scope đã quote, chứng từ cần có, deadline từ khách</text>
+
+  <path d="M480 562V606" stroke="#0F766E" stroke-width="12" stroke-linecap="round"/>
+  <path d="M458 590L480 614L502 590" stroke="#0F766E" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="102" y="628" width="756" height="74" rx="24" fill="#E7F3F0" stroke="#A6D2C9"/>
+  <text x="128" y="661" fill="#0A4F4B" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="19" font-weight="700">3. Ops triển khai booking, xe, chứng từ, cut-off</text>
+  <text x="128" y="688" fill="#0A4F4B" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="19" font-weight="700">và xử lý phát sinh theo đúng thông tin đã bàn giao</text>
+</svg>

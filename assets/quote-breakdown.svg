@@ -1,0 +1,19 @@
+<svg width="960" height="560" viewBox="0 0 960 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="560" rx="32" fill="#FFF9F0"/>
+  <rect x="54" y="48" width="852" height="464" rx="28" fill="#FFFDF8" stroke="#DDD5C8"/>
+  <text x="86" y="96" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="34" font-weight="700">Cấu trúc một báo giá logistics</text>
+  <text x="86" y="128" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20">Nhìn báo giá như các lớp chi phí chồng lên nhau.</text>
+
+  <rect x="120" y="184" width="720" height="74" rx="20" fill="#0F766E"/>
+  <rect x="156" y="282" width="648" height="62" rx="18" fill="#D9EFE8"/>
+  <rect x="198" y="362" width="564" height="56" rx="18" fill="#F6DEC8"/>
+  <rect x="254" y="434" width="452" height="40" rx="14" fill="#F1E7D8"/>
+
+  <text x="150" y="229" fill="#F8FFFD" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="28" font-weight="700">Freight</text>
+  <text x="150" y="320" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="24" font-weight="700">Local charges: THC, DOC, handling</text>
+  <text x="232" y="398" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="22" font-weight="700">Trucking / Customs / Delivery</text>
+  <text x="280" y="460" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20" font-weight="700">Surcharge / Seasonal fees / Notes</text>
+
+  <text x="122" y="506" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">Luôn kiểm tra: giá all-in hay chưa, hiệu lực đến ngày nào,</text>
+  <text x="122" y="530" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">phí nào có thể phát sinh thêm.</text>
+</svg>

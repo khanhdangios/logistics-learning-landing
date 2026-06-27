@@ -1,0 +1,41 @@
+<svg width="1040" height="620" viewBox="0 0 1040 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1040" height="620" rx="32" fill="#FFF9F0"/>
+  <rect x="34" y="34" width="972" height="552" rx="28" fill="#F8F2E8" stroke="#D5D0C6"/>
+
+  <text x="74" y="92" fill="#0A4F4B" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="28" font-weight="700">Ví dụ: Vận chuyển nội địa Hải Phòng → Cát Lái</text>
+  <text x="74" y="124" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">Một flow điển hình khi chuyển container giữa hai cảng trong nước trước khi giao về kho khách.</text>
+
+  <rect x="58" y="156" width="314" height="180" rx="28" fill="#ECF8F4" stroke="#9DCFC5" stroke-width="2"/>
+  <text x="92" y="208" fill="#0F766E" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="32" font-weight="700">1. Cảng Hải Phòng</text>
+  <text x="92" y="252" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="22">• Nhận container nội địa</text>
+  <text x="92" y="288" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="22">• Kiểm tra cut-off và local fee</text>
+  <text x="92" y="324" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="22">• Xác nhận lịch chuyển cảng</text>
+
+  <path d="M372 246H478" stroke="#0F766E" stroke-width="16" stroke-linecap="round"/>
+  <path d="M446 212L484 246L446 280" stroke="#0F766E" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g transform="translate(434 126)">
+    <path d="M58 46C58 20.5949 78.5949 0 104 0H170C195.405 0 216 20.5949 216 46V94H58V46Z" fill="#208E84"/>
+    <path d="M24 94H250L226 144H48L24 94Z" fill="#16655F"/>
+    <rect x="68" y="144" width="138" height="30" rx="9" fill="#C86F33"/>
+    <circle cx="138" cy="184" r="24" fill="#208E84"/>
+  </g>
+  <text x="488" y="378" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="30" font-weight="700">2. Tàu nội địa</text>
+  <text x="442" y="416" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20">Di chuyển giữa hai cảng theo</text>
+  <text x="442" y="444" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="20">lịch coastwise trong nước</text>
+
+  <path d="M696 246H828" stroke="#0F766E" stroke-width="16" stroke-linecap="round"/>
+  <path d="M790 212L828 246L790 280" stroke="#0F766E" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="828" y="156" width="154" height="188" rx="28" fill="#ECF8F4" stroke="#9DCFC5" stroke-width="2"/>
+  <text x="854" y="208" fill="#0F766E" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="32" font-weight="700">3. Cát Lái</text>
+  <text x="846" y="252" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="22">• Nhận cont tại</text>
+  <text x="868" y="282" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="22">đầu vào cảng</text>
+  <text x="846" y="314" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="22">• Giao xe về</text>
+  <text x="868" y="344" fill="#16211C" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="22">kho khách</text>
+
+  <rect x="74" y="458" width="896" height="96" rx="22" fill="#FFFDF8" stroke="#E3D9C9"/>
+  <text x="100" y="492" fill="#0A4F4B" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="22" font-weight="700">Điểm cần nhớ</text>
+  <text x="100" y="520" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">• Hỏi rõ ai chịu xe kéo đầu đi và đầu đến để tránh tranh cãi chi phí.</text>
+  <text x="100" y="544" fill="#5C675D" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" font-size="18">• Kiểm tra lịch tàu, thời gian nằm bãi và khả năng giao nối chuyến nếu khách cần gấp.</text>
+</svg>
